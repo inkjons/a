@@ -1,11 +1,4 @@
 // Versión Base de la Calculadora
-$c="calculadora"; 
-$numero1 = 1;
-$numero2 = 2;
 
 
-
-
-echo = $numero1 + $numero2;
-[Operación] Función Suma Implementada.
 [Operación] Función Resta Implementada.
